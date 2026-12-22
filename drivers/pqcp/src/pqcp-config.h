@@ -41,7 +41,7 @@
  * parameter-set-independent functions. It's ok to use this even if we
  * only activate one parameter set.
  */
-#define MLD_CONFIG_MULTILEVEL_BUILD
+//#define MLD_CONFIG_MULTILEVEL_BUILD
 
 /* Prefix for exported function names.
  *
@@ -53,7 +53,7 @@
  * mldsa/mldsa_native.h, and `MLD_NAMESPACE()` (parameter-set-independent)
  * and `MLD_NAMESPACE_KL()` (parameter-set-specific) in mldsa/src/common.h.
  */
-#define MLD_CONFIG_NAMESPACE_PREFIX tf_psa_crypto_pqcp_mldsa
+#define MLD_CONFIG_NAMESPACE_PREFIX tf_psa_crypto_pqcp_mldsa87
 
 /* We have not integrated our RNG into mldsa-native. Instead, we call
  * lower-level deterministic functions directly, and take care of the RNG
